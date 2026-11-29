@@ -1,0 +1,16 @@
+# Build output and local state - never committed, only ever shipped via GitHub Releases.
+/dist/
+/build/
+/_backups/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+
+# Leftover from copying the ZimByte project as a starting point for this one - not part of
+# KeyJoy and has its own separate git history under site/project-dev/.git.
+/site/
+/ZimByte.spec
+/compile.txt
+/CHANGES.md
+/mono_preview_*.png
